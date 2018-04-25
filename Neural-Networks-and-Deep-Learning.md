@@ -29,3 +29,7 @@ The course MIT S.094 mentioned a playground of tensorflow, which involves some b
 Break into two sub-task. One is to split the digits into a sequence and the other is recognizing the individual digits.
 * Three layer network is used.
 * The output layer has 10 neurons, rather than 4, which is sufficient for that power (2,4)=16. Reason: according to experiment, 10 is better than 4.
+
+5. Learning with gradient descent <br />
+* Tranining data set - MNIST.
+* Cost function -  to achieve the goal that certain weights and biases approximates y for all x. MSE, mean squared error. As small as possible, by doing so using gradient descent.
