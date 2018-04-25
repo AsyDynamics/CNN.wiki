@@ -33,3 +33,10 @@ Break into two sub-task. One is to split the digits into a sequence and the othe
 5. Learning with gradient descent <br />
 * Tranining data set - MNIST.
 * Cost function -  to achieve the goal that certain weights and biases approximates y for all x. MSE, mean squared error. As small as possible, by doing so using gradient descent.
+* Reason for introduction of the MSE: the image that correctly classified is not a smooth function of weight and bias, thus there is no clue how to change the weight and bias. (MSE is smooth function)
+* Gradient descent - a technique to solve minimization problem.
+* To find min of C (error) function, compute derivative is suitable with a few variables.
+* Analog method as the ball rolling down the valley - gradient descent - learning rate $\eta$ varied to make sure neither the delta function goes positive nor the gradient descent algorithm runs slowly.
+* Stochastic gradient descent -  speed up learning
+
+6. Implementing network to classify digits
