@@ -1,0 +1,2 @@
+Welcome to the CNN wiki!
+The study planning of 5AUA0 involves two self-learning course, cs231n and MIT S.094. The prerequisite of cs231n is cs229, machine learning and that of MIT S.094, may be MIT S.099. The notes during the learning process are written here.
