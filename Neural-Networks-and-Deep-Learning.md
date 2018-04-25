@@ -1,6 +1,7 @@
 ## Introduction
 The course MIT S.094 mentioned a playground of tensorflow, which involves some basic knowledge of neural networks (http://neuralnetworksanddeeplearning.com). Here stores the study notes.
 ## Ch1 - Using neural nets to recognize handwritten digits
+
 1. Perceptron <br />
 * Takes multiple binary input and produces single binary output, using _weight_.
 * In other words, the weighted sum of input is compared with the threshold to determine the output. Different threshold and weight leads to different model of decision making.
@@ -14,3 +15,17 @@ The course MIT S.094 mentioned a playground of tensorflow, which involves some b
 * Little modification of sigmoid compared to perceptron such that tiny change of weight or/and bias causes small change in output.
 * Difference 1 with perceptron: The inputs could takes on any value between 0 and 1, instead of just 0 and 1 (binary).
 * Difference 2 with perceptron: The outputs are no longer only 1 or 0. Instead it's $\sigma(\omega*x+b)$.
+* Watch out the shape of sigma function, which is a smooth curve. If it's a step function, then the sigmoid neuron would be a perceptron.
+* The smoothness of sigma function is the key and it guarantees that small change of weight or/and bias produces small change of output.
+
+3. The architecture of neural networks <br />
+* Terminology: input layer, input neuron(s), output layer, output neuron(s), hidden layer(s).
+* Multiple layers networks are called **multilayer perceptrons** or **MLP** even it's composed of sigmoid neurons.
+* Design heuristics for hidden layers - help get the behaviour out of nets.
+* Feedforward neural networks - no loop; output from one layer is used as input to next layer.
+* Recurrent neural networks - loops are possible, less influential than feedforward.
+
+4. A simple network to classify handwritten digits <br />
+Break into two sub-task. One is to split the digits into a sequence and the other is recognizing the individual digits.
+* Three layer network is used.
+* The output layer has 10 neurons, rather than 4, which is sufficient for that power (2,4)=16. Reason: according to experiment, 10 is better than 4.
