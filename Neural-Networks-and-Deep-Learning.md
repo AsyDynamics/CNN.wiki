@@ -40,3 +40,11 @@ Break into two sub-task. One is to split the digits into a sequence and the othe
 * Stochastic gradient descent -  speed up learning
 
 6. Implementing network to classify digits
+* Define a class to describe the neural networks. Number of neurons as input parameters.
+* Wow, just amazing! My first attemp with random weights and biases seems to get a satisfying accuracy rate, more than 94%.
+* Performance needs to be compared with baseline, which could be randomly guessing - 1/10 rate, or guessing based on the darkness - black pixel of images, or support vector machine, the so called SVM. At present, SVM performs roughly the same as CNN but later with improvement of our algothrim, it would get much better.
+
+7. Towards deep learning 
+* The weights and biases are randomly selected. How to explain it?
+* Now design weights and biases mannually, to determine if an image includes a face.
+* Stochastic gradient descent and backpropagation alone may be slow, and since 2006, new technique is introduced.
