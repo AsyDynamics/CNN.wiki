@@ -16,3 +16,7 @@ Techniques that will be developed in this chapter include: a better cost functio
 * Using the quadratic cost when we have linear neurons in the output layer
 
 3. Using the cross-entropy to classify MNIST digits <br />
+* import network2
+* Training results improves slightly, but anyway, it's convincing.
+
+4. What does the cross-entropy mean? Where does it come from?
