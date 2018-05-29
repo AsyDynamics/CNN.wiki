@@ -4,11 +4,13 @@ A convolutional network architecture
 
 
 1. intro *****************
+
 use 12X fewer parameter than the winning architecture two years ago, while being more accurate;
 efficiency of power and memory use, could be put to real world use;
 paper foucus on efficient deep learning architecture;
 
 2. related work**********
+
 standard CNN structure: stacked convolutional layer followed by one or moe fully connected layers; with larger dataset, increase layer number and size, using dropout to fix overfitting.
 
 contrary to fixed 2-layer deep model, all filters in Inception model are learned, and inception layers are repeated to a 22-layer model in googlenet model.
