@@ -6,6 +6,7 @@
 * Call command palette: menu bar/view/console; ctrl+shift+p
 * Enable python+virtualenv build system: menu bar/tool/build system/**python+virtualenv**
 * Virtualenv: ctrl+shif+p, search **Virtualenv: Activate**, **Virtualenv: Deactivate**,etc
+* Disable sublime linter: ctrl+shif+p, search **Anaconda:Disable linter on this file**
 
 ## gcloud sdk
 * Show configure <br>
