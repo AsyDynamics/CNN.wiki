@@ -24,3 +24,6 @@
 `gcloud compute instances start instance_name` <br>
 `gcloud compute instances stop instance_name` <br>
 `gcloud compute ssh user_name@instance_name` <br>
+
+## Pi <br>
+* CSI camera, to use cv2, `sudo modprobe bcm2835-v4l2`
